@@ -4,7 +4,7 @@ An Android map of the pistes and lifts in Tignes that works without signal. It h
 
 ## Install it on your phone
 
-You need Android 8 or later and about 200 MB of free space. The download is about 70 MB, so Wi-Fi is advised but not required.
+You need Android 8 or later and about 200 MB of free space. The download is about 75 MB, so Wi-Fi is advised but not required.
 
 1. On your phone, open this page in Chrome and tap **[Download the app](https://github.com/svvagga/tignes-map/raw/main/tignes-map.apk)**. If Chrome warns that the file might be harmful, tap **Download anyway**.
 2. When it has finished, open **tignes-map.apk** from the notification or from your Downloads.
@@ -20,7 +20,7 @@ The wording can differ a little between phones.
 
 There's also a web version for a computer, or if you don't want to install the app. It works offline too, but the photos have less detail, the map can't turn with you, and showing your location may not work.
 
-1. Open **[tignes-map.html](https://github.com/svvagga/tignes-map/blob/main/tignes-map.html)** and tap the download button (an arrow pointing down, labelled "Download raw file"). It's 15 MB.
+1. Open **[tignes-map.html](https://github.com/svvagga/tignes-map/blob/main/tignes-map.html)** and tap the download button (an arrow pointing down, labelled "Download raw file"). It's 16 MB.
 2. Open the downloaded file in Chrome or another browser.
 
 It doesn't check for updates, so download it again from here to get a newer version.
@@ -39,6 +39,7 @@ Version 1.0 can't check for updates, so download the new version from here once.
 - **Compass button:** tap to switch between north up, turning with you, and the piste map view, which faces south-west like the official map.
 - **Layers button:** switches between the painted map and aerial photos.
 - **Places button (map pin):** shows or hides toilets, food and cafés, bars, first aid and pharmacies, drinking water, food shops, cash machines and bus stops. Tap one for details, or tap a group to see everything there.
+- **Favourites:** tap the star in the details of a piste, lift or place. The **Favourites** button at the top then shows only those. They're saved on your own phone.
 - **Pistes and lifts:** tap one for details. Tap the down arrow to shrink the details and keep it highlighted.
 
 Each lift has a symbol for its type, repeated along the line. Lifts are all dark purple unless you turn on **Colour by type** in the places panel, which gives these colours:
