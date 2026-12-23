@@ -4,7 +4,7 @@ An Android map of the pistes and lifts in Tignes that works without signal. It h
 
 ## Install it on your phone
 
-You need Android 8 or later, about 200 MB of free space, and Wi-Fi for the download (about 70 MB).
+You need Android 8 or later and about 200 MB of free space. The download is about 70 MB, so Wi-Fi is advised but not required.
 
 1. On your phone, open this page in Chrome and tap **[Download the app](https://github.com/svvagga/tignes-map/raw/main/tignes-map.apk)**. If Chrome warns that the file might be harmful, tap **Download anyway**.
 2. When it has finished, open **tignes-map.apk** from the notification or from your Downloads.
