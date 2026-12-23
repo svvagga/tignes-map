@@ -1,6 +1,6 @@
 # Tignes map
 
-An Android map of the pistes and lifts in Tignes that works without signal. It has a painted winter map and an aerial photo view.
+An Android map of the pistes and lifts in Tignes that works without signal. It has a painted winter map, an aerial photo view and a tube map that shows how the pistes and lifts connect.
 
 ## Install it on your phone
 
@@ -37,7 +37,8 @@ Version 1.0 can't check for updates, so download the new version from here once.
 
 - **Zoom or turn the map:** pinch to zoom, or twist clearly with two fingers to turn.
 - **Compass button:** tap to switch between north up, turning with you, and the piste map view, which faces south-west like the official map.
-- **Layers button:** switches between the painted map and aerial photos.
+- **Layers button:** switches between the painted map, aerial photos and the tube map.
+- **Tube map:** a simplified map in the style of a metro map. It isn't to scale. Pistes are thick lines with arrows pointing downhill, and lifts are thin double lines. Tap a station to see which pistes and lifts you can take from there. Zoom in to see the names.
 - **Places button (map pin):** shows or hides toilets, food and cafés, bars, first aid and pharmacies, drinking water, food shops, cash machines and bus stops. Tap one for details, or tap a group to see everything there.
 - **Favourites:** tap the star in the details of a piste, lift or place. The **Favourites** button at the top then shows only those. They're saved on your own phone.
 - **Pistes and lifts:** tap one for details. Tap the down arrow to shrink the details and keep it highlighted.
