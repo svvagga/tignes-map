@@ -1,9 +1,53 @@
 # Tignes map
 
-Offline piste and lift map of Tignes for Android (8.0 or later).
+An Android map of the pistes and lifts in Tignes that works without signal. It has a painted winter map and an aerial photo view.
 
-**[Download the app](https://github.com/svvagga/tignes-map/raw/main/tignes-map.apk)** (30 MB), then open the file to install it.
+## Install it on your phone
 
-Figures are unofficial, and the map can't show what is open. Follow the signs on the mountain.
+You need Android 8 or later, about 200 MB of free space, and Wi-Fi for the download (about 70 MB).
 
-Pistes and lifts © OpenStreetMap contributors (ODbL), via Overture Maps. Aerial photos © IGN BD ORTHO. Terrain: Copernicus DEM © DLR and Airbus, provided under Copernicus by the EU and ESA.
+1. On your phone, open this page in Chrome and tap **[Download the app](https://github.com/svvagga/tignes-map/raw/main/tignes-map.apk)**. If Chrome warns that the file might be harmful, tap **Download anyway**.
+2. When it has finished, open **tignes-map.apk** from the notification or from your Downloads.
+3. The first time, Android says that Chrome isn't allowed to install apps. Tap **Settings**, turn on **Allow from this source**, then go back.
+4. Tap **Install**. If Play Protect shows a warning, that's because the app isn't from the Play Store. Tap **More details**, then **Install anyway**.
+5. Open **Tignes map**. Tap the target button once and allow location, so that it can show where you are.
+
+Before you go up, turn on aeroplane mode and check that the map opens. You can turn "Allow from this source" off again after installing.
+
+The wording can differ a little between phones.
+
+## Update it
+
+When you have a connection, the app checks this page for a newer version and shows a **Download** button if there is one. You can also check yourself: tap **Find a piste or lift**, scroll to the bottom and tap **Check for a new version**.
+
+Download and open the new file as above, then tap **Update**. You don't need to remove the old version first.
+
+Version 1.0 can't check for updates, so download the new version from here once.
+
+## Use it
+
+- **Turn the map:** twist with two fingers.
+- **Compass button:** tap to switch between north up, turning with you, and the usual resort map view.
+- **Layers button:** switches between the painted map and aerial photos.
+- **Pistes and lifts:** tap one for details. Tap the down arrow to shrink the details and keep it highlighted.
+
+| Lift | On the map |
+| --- | --- |
+| Chairlift | Purple, thin solid line |
+| Gondola | Orange, thick solid line |
+| Cable car | Teal, double line |
+| Funicular (underground) | Dark grey, dashed line |
+| Drag lift | Pink, dotted line |
+| Magic carpet | Brown, short dashes |
+
+## Privacy
+
+Your location stays on your phone. The app only uses the internet to check for a newer version.
+
+## Safety
+
+This is not an official map and doesn't show which pistes are open. Follow the piste markers, signs and closures on the mountain. A few pistes are missing because the map data has no line for them.
+
+## Credits
+
+Pistes and lifts © OpenStreetMap contributors (ODbL), via Overture Maps. Aerial photos © IGN BD ORTHO. Contains modified Copernicus Sentinel data 2025. Terrain: Copernicus DEM © DLR and Airbus, provided under Copernicus by the EU and ESA.
