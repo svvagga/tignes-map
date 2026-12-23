@@ -29,9 +29,10 @@ Version 1.0 can't check for updates, so download the new version from here once.
 - **Zoom or turn the map:** pinch to zoom, or twist clearly with two fingers to turn.
 - **Compass button:** tap to switch between north up, turning with you, and the piste map view, which faces south-west like the official map.
 - **Layers button:** switches between the painted map and aerial photos.
+- **Places button (map pin):** shows or hides toilets, food and cafés, bars, first aid and pharmacies, drinking water, food shops, cash machines and bus stops. Tap one for details, or tap a group to see everything there.
 - **Pistes and lifts:** tap one for details. Tap the down arrow to shrink the details and keep it highlighted.
 
-Each lift has a symbol for its type, repeated along the line.
+Each lift has a symbol for its type, repeated along the line. Lifts are all dark purple unless you turn on **Colour by type** in the places panel, which gives these colours:
 
 | Lift | On the map |
 | --- | --- |
@@ -44,12 +45,14 @@ Each lift has a symbol for its type, repeated along the line.
 
 ## Privacy
 
-Your location stays on your phone. The app only uses the internet to check for a newer version.
+Your location stays on your phone. The app only uses the internet to check for a newer version. Tapping a phone number opens your phone app, and nothing is dialled until you press call.
 
 ## Safety
 
-This is not an official map and doesn't show which pistes are open. Follow the piste markers, signs and closures on the mountain. A few pistes are missing because the map data has no line for them.
+This is not an official map and doesn't show which pistes are open. Follow the piste markers, signs and closures on the mountain. A few pistes are missing because the map data has no line for them. Places can be missing, closed or slightly out of position.
+
+In an accident, call the Tignes ski patrol on +33 4 79 06 32 00 or tell the nearest lift staff. Give the name of the piste and the number on the nearest piste marker.
 
 ## Credits
 
-Pistes and lifts © OpenStreetMap contributors (ODbL), via Overture Maps. Aerial photos © IGN BD ORTHO. Contains modified Copernicus Sentinel data 2025. Terrain: Copernicus DEM © DLR and Airbus, provided under Copernicus by the EU and ESA.
+Pistes and lifts © OpenStreetMap contributors (ODbL), via Overture Maps. Aerial photos © IGN BD ORTHO. Contains modified Copernicus Sentinel data 2025. Terrain: Copernicus DEM © DLR and Airbus, provided under Copernicus by the EU and ESA. Businesses: Overture Maps Foundation, with data from Meta, Foursquare and All the Places.
