@@ -26,10 +26,12 @@ Version 1.0 can't check for updates, so download the new version from here once.
 
 ## Use it
 
-- **Turn the map:** twist with two fingers.
-- **Compass button:** tap to switch between north up, turning with you, and the usual resort map view.
+- **Zoom or turn the map:** pinch to zoom, or twist clearly with two fingers to turn.
+- **Compass button:** tap to switch between north up, turning with you, and the piste map view, which faces south-west like the official map.
 - **Layers button:** switches between the painted map and aerial photos.
 - **Pistes and lifts:** tap one for details. Tap the down arrow to shrink the details and keep it highlighted.
+
+Each lift has a symbol for its type, repeated along the line.
 
 | Lift | On the map |
 | --- | --- |
