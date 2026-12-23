@@ -16,6 +16,15 @@ Before you go up, turn on aeroplane mode and check that the map opens. You can t
 
 The wording can differ a little between phones.
 
+## Or use it in a browser
+
+There's also a web version for a computer, or if you don't want to install the app. It works offline too, but the photos have less detail, the map can't turn with you, and showing your location may not work.
+
+1. Open **[tignes-map.html](https://github.com/svvagga/tignes-map/blob/main/tignes-map.html)** and tap the download button (an arrow pointing down, labelled "Download raw file"). It's 15 MB.
+2. Open the downloaded file in Chrome or another browser.
+
+It doesn't check for updates, so download it again from here to get a newer version.
+
 ## Update it
 
 When you have a connection, the app checks this page for a newer version and shows a **Download** button if there is one. You can also check yourself: tap **Find a piste or lift**, scroll to the bottom and tap **Check for a new version**.
