@@ -1,1 +1,1 @@
-{"version": "1.5", "notes": "New tube map view: tap the layers button to see how the pistes and lifts connect, and tap a station to see what you can take from there."}
+{"version": "1.6", "notes": "Piste lengths and gradients are now our own calculations, so some have changed. The tube map is now the metro map, with a new look. Accident numbers are at the top of the places panel, and the ski patrol posts are no longer on the map."}

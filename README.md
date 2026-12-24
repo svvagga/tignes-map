@@ -1,6 +1,6 @@
 # Tignes map
 
-An Android map of the pistes and lifts in Tignes that works without signal. It has a painted winter map, an aerial photo view and a tube map that shows how the pistes and lifts connect.
+An Android map of the pistes and lifts in Tignes that works without signal. It has a painted winter map, an aerial photo view and a metro map that shows how the pistes and lifts connect.
 
 ## Install it on your phone
 
@@ -37,9 +37,9 @@ Version 1.0 can't check for updates, so download the new version from here once.
 
 - **Zoom or turn the map:** pinch to zoom, or twist clearly with two fingers to turn.
 - **Compass button:** tap to switch between north up, turning with you, and the piste map view, which faces south-west like the official map.
-- **Layers button:** switches between the painted map, aerial photos and the tube map.
-- **Tube map:** a simplified map in the style of a metro map. It isn't to scale. Pistes are thick lines with arrows pointing downhill, and lifts are thin double lines. Tap a station to see which pistes and lifts you can take from there. Zoom in to see the names.
-- **Places button (map pin):** shows or hides toilets, food and cafés, bars, first aid and pharmacies, drinking water, food shops, cash machines and bus stops. Tap one for details, or tap a group to see everything there.
+- **Layers button:** switches between the painted map, aerial photos and the metro map.
+- **Metro map:** a simplified diagram. It isn't to scale. Pistes are thick lines with arrows pointing downhill, and lifts are thin double lines. Tap a station to see which pistes and lifts you can take from there. Zoom in to see the names.
+- **Places button (map pin):** shows or hides toilets, food and cafés, bars, doctors and pharmacies, drinking water, food shops, cash machines and bus stops. Tap one for details, or tap a group to see everything there.
 - **Favourites:** tap the star in the details of a piste, lift or place. The **Favourites** button at the top then shows only those. They're saved on your own phone.
 - **Pistes and lifts:** tap one for details. Tap the down arrow to shrink the details and keep it highlighted.
 
@@ -62,8 +62,14 @@ Your location stays on your phone. The app only uses the internet to check for a
 
 This is not an official map and doesn't show which pistes are open. Follow the piste markers, signs and closures on the mountain. A few pistes are missing because the map data has no line for them. Places can be missing, closed or slightly out of position.
 
-In an accident, call the Tignes ski patrol on +33 4 79 06 32 00 or tell the nearest lift staff. Give the name of the piste and the number on the nearest piste marker.
+In an accident, call the Tignes ski patrol on +33 4 79 06 32 00, call 112, or tell the nearest lift staff. Both numbers are at the top of the places panel in the app. Give the name of the piste and the number on the nearest piste marker.
 
-## Credits
+## Credits and licences
 
-Pistes and lifts © OpenStreetMap contributors (ODbL), via Overture Maps. Aerial photos © IGN BD ORTHO. Contains modified Copernicus Sentinel data 2025. Terrain: Copernicus DEM © DLR and Airbus, provided under Copernicus by the EU and ESA. Businesses: Overture Maps Foundation, with data from Meta, Foursquare and All the Places.
+This is an independent map. No ski resort, lift company, transport operator or data provider made it or endorses it.
+
+- **Pistes, lifts, buildings and public facilities:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the [ODbL](licences/ODbL-1.0.txt), via the [Overture Maps Foundation](https://overturemaps.org). Some building outlines are from Microsoft, also under the ODbL. Our changed version is free to download from the [data folder](data).
+- **Piste lengths and gradients:** our own calculations, using ground heights from IGN – RGE ALTI, December 2026, under the [Licence Ouverte 2.0](licences/etalab-2.0.txt).
+- **Aerial photos:** IGN – BD ORTHO, photographed in summer 2022 and 2024, under the [Licence Ouverte 2.0](licences/etalab-2.0.txt), with colours adjusted. The Italian side contains modified Copernicus Sentinel data 2025.
+- **Painted map:** painted by our own software. Contains modified Copernicus Sentinel data 2025 and 2026. Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+- **Restaurants, bars, shops and doctors:** Overture Maps Foundation, December 2026, with data from Meta and BrightQuery under the [CDLA Permissive 2.0](licences/CDLA-Permissive-2.0.txt) and AllThePlaces (CC0). Some entries: Copyright 2024 Foursquare Labs, Inc. All rights reserved. Available under the [Apache License 2.0](licences/Apache-2.0.txt). Foursquare data was transformed to the Overture schema, then changed for this map. See [Foursquare's notice](https://opensource.foursquare.com/places-notice-txt/).
